@@ -21,11 +21,20 @@ for rel in pages:
     p = os.path.join(ROOT, rel); s = open(p, encoding='utf-8').read(); s0 = s
     def repl(m):
         fams = {f.split(':')[0].replace('+', ' ') for f in re.findall(r'family=([^&]+)', m.group(1))}
-        return (TAGS + '\n') if fams <= HOSTED else m.group(0)
+        if fams and fams <= HOSTED:
+            return TAGS + '\n'
+        bundles = {
+            'editorial': {'Inter', 'Inter Tight', 'JetBrains Mono'},
+            'company': {'Instrument Serif', 'DM Sans', 'DM Mono'},
+        }
+        for name, families in bundles.items():
+            if fams and fams <= families:
+                return f'<link rel="stylesheet" href="/assets/webfonts/v1/{name}.css">\n'
+        return m.group(0)
     s = LINK.sub(repl, s)
-    if '/assets/fonts/fonts.css' in s:
+    if '/assets/fonts/fonts.css' in s or '/assets/webfonts/v1/' in s:
         s = PRECONNECT.sub('', s)
         # keep exactly one copy of the tags
-        while s.count('/assets/fonts/fonts.css') > 1:
+        while s.count(TAGS) > 1:
             i = s.rindex(TAGS); s = s[:i] + s[i + len(TAGS):]
     if s != s0: open(p, 'w', encoding='utf-8').write(s); print('fonts ->', rel)

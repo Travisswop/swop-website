@@ -32,6 +32,9 @@ jobs:
         with:
           ref: ${{ github.head_ref || github.ref_name }}
 
+      - name: Verify self-hosted fonts
+        run: node --test test/font-hosting.test.js
+
       - name: Regenerate
         run: python3 tools/build-agent-files.py
 
