@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>Nobody Broke the Encryption. The Logins Broke.</title>
-<meta name="description" content="Almost every major breach is an authentication failure, not a cryptography failure. What email-era logins get wrong, what public-key auth actually fixes, and why post-quantum Ethereum solves a different problem on a different clock.">
+<meta name="description" content="Almost no breach defeats cryptography. AI's new lattice result dented the post-quantum replacement before anyone deployed it, which makes agility the real asset — and raises a fair question about who finishes a migration first.">
 <link rel="canonical" href="https://www.swopme.co/blog/nobody-broke-the-encryption">
 <link rel="icon" href="/favicon.ico">
 <meta property="og:type" content="article">
@@ -15,8 +15,8 @@
 <meta property="og:image" content="https://www.swopme.co/blog/nobody-broke-the-encryption/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="article:published_time" content="2026-11-17">
-<meta property="article:modified_time" content="2026-11-17">
+<meta property="article:published_time" content="2026-12-03">
+<meta property="article:modified_time" content="2026-12-03">
 <meta property="article:author" content="Swop Team">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://www.swopme.co/blog/nobody-broke-the-encryption/og.png">
@@ -28,9 +28,9 @@
   "@context": "https://schema.org",
   "@type": "Article",
   "headline": "Nobody broke the encryption. The logins broke.",
-  "description": "Almost every major breach is an authentication failure, not a cryptography failure. What email-era logins get wrong, what public-key auth actually fixes, and why post-quantum Ethereum solves a different problem on a different clock.",
-  "datePublished": "2026-11-17",
-  "dateModified": "2026-11-17",
+  "description": "Almost no breach defeats cryptography. AI's new lattice result dented the post-quantum replacement before anyone deployed it, which makes agility the real asset — and raises a fair question about who finishes a migration first.",
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
   "author": {"@type": "Organization", "name": "Swop Team", "url": "https://www.swopme.co/blog/authors/swop-team"},
   "publisher": {"@type": "Organization", "name": "Swop", "url": "https://www.swopme.co"},
   "mainEntityOfPage": "https://www.swopme.co/blog/nobody-broke-the-encryption"
@@ -83,6 +83,22 @@
     },
     {
       "@type": "Question",
+      "name": "Did AI just break encryption?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. In late November 2026 Anthropic published papers describing a theoretical quantum algorithm against the lattice problems behind the ML-KEM and ML-DSA post-quantum standards, reportedly found with an internal research model. An independent review group of cryptographers concluded it “falls far short of compromising the current NIST standards,” estimating a cost of a 302-digit number of quantum operations, with no improvement to classical attacks and a requirement for a large quantum computer that does not exist. Separately, AI-written GPU code set new RSA factoring records at RSA-260 and RSA-896, which lowered the engineering cost of known methods rather than breaking the underlying problem. RSA-2048 has not been factored."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Who is further along on post-quantum migration, banks or Ethereum?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "By published timelines, Ethereum. Its post-quantum roadmap is public and targets core infrastructure around 2029. On the institutional side, US National Security Memorandum 10 set a goal of mitigating as much quantum risk as feasible by 2035, and NIST's draft transition guidance proposes deprecating RSA-2048 and ECC-256 by 2030 and disallowing them after 2035. For the financial sector specifically there is no binding mandate yet, only a G7 roadmap and anticipated regulation. The caveat worth keeping is that banks migrate systems where a failed upgrade stops payments, so caution there is rational rather than merely slow."
+      }
+    },
+    {
+      "@type": "Question",
       "name": "Would post-quantum cryptography have prevented recent breaches?",
       "acceptedAnswer": {
         "@type": "Answer",
@@ -123,9 +139,9 @@
 <div class="wrap">
 <div class="art-crumb"><a href="/blog">Blog</a><span>/</span><span class="cur">Perspective</span></div>
 <h1 class="tight">Nobody broke the encryption. The logins broke.</h1>
-<p class="art-dek">Almost nothing that got breached this year was breached by defeating cryptography. The maths held. The way we prove who we are did not &mdash; and the fix being sold for the next decade addresses a different problem entirely.</p>
+<p class="art-dek">AI just found a new attack on the cryptography meant to replace what we use now &mdash; and nothing deployed is broken. The useful question is not whose maths is safest. It is who can still change it when the ground moves.</p>
 <div class="art-meta">
-<span class="by"><span class="ini">ST</span><a class="nm" href="/blog/authors/swop-team">Swop Team</a><span class="sep"></span><span class="mono">Nov 17, 2026</span><span class="sep"></span><span class="mono">Updated Nov 17, 2026</span><span class="sep"></span><span class="mono">15 min read</span></span>
+<span class="by"><span class="ini">ST</span><a class="nm" href="/blog/authors/swop-team">Swop Team</a><span class="sep"></span><span class="mono">Dec 3, 2026</span><span class="sep"></span><span class="mono">Updated Dec 3, 2026</span><span class="sep"></span><span class="mono">18 min read</span></span>
 <span class="share"><a href="#" id="copy-link">Copy link</a><a href="https://x.com/intent/tweet?text=Nobody%20broke%20the%20encryption.%20The%20logins%20broke.&url=https%3A%2F%2Fwww.swopme.co%2Fblog%2Fnobody-broke-the-encryption" target="_blank" rel="noopener">X</a><a href="https://warpcast.com/~/compose?text=Nobody%20broke%20the%20encryption.%20The%20logins%20broke.&embeds[]=https%3A%2F%2Fwww.swopme.co%2Fblog%2Fnobody-broke-the-encryption" target="_blank" rel="noopener">Farcaster</a></span>
 </div>
 </div>
@@ -141,7 +157,7 @@
 <a href="#s3">What public-key auth actually fixes</a>
 <a href="#s4">Why legacy systems keep losing this fight</a>
 <a href="#s5">The quantum question, honestly</a>
-<a href="#s6">What wallets do not fix</a>
+<a href="#s6">Who would you bet on to actually finish?</a>
 <a href="#s7">Where Swop actually stands today</a>
 <a href="#faq">FAQ</a>
 </aside>
@@ -261,15 +277,46 @@
 </svg>
 <figcaption>Ethereum&rsquo;s published post-quantum roadmap targets core infrastructure around 2029. Nothing on either line fixes the other.</figcaption>
 </figure>
+<p>And then, over the last fortnight, the story got stranger in a way that matters for this argument.</p>
+<p>In late November 2026, Anthropic published a set of papers describing a <em>theoretical quantum algorithm</em> against the structured lattice problems underlying ML-KEM and ML-DSA &mdash; the two post-quantum standards governments have been telling everyone to adopt. The result was reportedly found with an internal research model, which is the part that made headlines: an AI system producing novel cryptanalysis rather than assisting with it.</p>
+<p>Before that becomes a reason to panic, the numbers deserve to be stated, because almost every retelling dropped them. An independent review group of cryptographers concluded the attack &ldquo;falls far short of compromising the current NIST standards,&rdquo; with a cost estimated at a <strong>302-digit number of quantum operations</strong> &mdash; a quantity for which &ldquo;astronomically large&rdquo; is an understatement. It offers no improvement to classical attacks. It requires a large quantum computer that does not exist. Anthropic&rsquo;s own statement said the results &ldquo;do not have practical, real-world consequences for today&rsquo;s security systems,&rdquo; and hybrid deployments that pair ML-KEM with elliptic curves are unaffected.</p>
+<p>The same fortnight produced a parallel story about RSA. AI coding agents wrote GPU code that set new factoring records &mdash; RSA-260, then RSA-896. Records are records, and those are genuine. They are also nowhere near RSA-2048, and what fell was the <em>engineering cost</em> of running known methods rather than the difficulty of the underlying problem. No verified polynomial-time factoring algorithm has been shown to anyone outside those labs, and the rumour that one exists remains a rumour.</p>
+<p>So nothing deployed is broken. But notice which thing took the dent. It was not the old cryptography everyone is migrating away from &mdash; it was <strong>the replacement</strong>, before most institutions have finished deploying it. If you were treating post-quantum migration as a destination, that is the week the destination moved.</p>
 <p>So: real work, credible people, genuinely the right direction. And it has close to nothing to do with the breaches in the first half of this post. Post-quantum cryptography protects against a future adversary who can break today&rsquo;s maths. It does not protect against a phishing page, an unpatched server, a stolen session cookie, or a support agent who believed a convincing story. Anyone selling quantum resistance as the answer to the current security crisis is answering a different question on a different clock.</p>
 <p>The one place the two timelines genuinely touch is &ldquo;harvest now, decrypt later&rdquo; &mdash; data captured today and decrypted when the hardware exists. That is a real reason to migrate in advance, and it is an argument about long-lived secrets, not about logins.</p>
 
-<h2 id="s6">What wallets do not fix</h2>
-<p>If this piece stopped here it would be a sales pitch, so here is the other side. Moving to keys deletes a category of attack and creates two more.</p>
-<p>The first is that you can now lose the key, permanently, with no appeal. The second is that attackers followed. The dominant attack on wallet users is not cracking keys; it is persuading people to sign something &mdash; a transaction that grants spending approval, a message that authorises a transfer. The cryptography works perfectly and signs exactly what it was asked to. Phishing did not disappear when the industry moved to keys. It moved from &ldquo;give me your password&rdquo; to &ldquo;approve this,&rdquo; which is harder to spot, because the thing you are approving is often unreadable.</p>
-<p>Keys change <em>who</em> can be attacked, from the provider&rsquo;s database to the individual&rsquo;s judgement at the moment of signing. That is an improvement at scale &mdash; one breach stops meaning millions of accounts &mdash; and it is not the end of the problem.</p>
+<h2 id="s6">Who would you bet on to actually finish?</h2>
+<p>Here is where it gets interesting, and where we will show our hand. Both sides of the financial system face the same migration. The question is not who understands cryptography better &mdash; the banks employ superb cryptographers. The question is who can <em>ship a change to their own foundations</em>, and that is an organisational question rather than a technical one.</p>
+<p>Take the timelines at face value. Ethereum&rsquo;s post-quantum roadmap is public, argued over in the open, and targets core infrastructure around <strong>2029</strong>. On the institutional side, the United States&rsquo; National Security Memorandum 10 set the aim of mitigating as much quantum risk as feasible by <strong>2035</strong>; NIST&rsquo;s transition guidance, still a draft, proposes deprecating RSA-2048 and ECC-256 by 2030 and disallowing them after 2035. Agencies have been inventorying quantum-vulnerable systems annually under OMB guidance since 2022 &mdash; an exercise that is now four years old and has produced inventories rather than migrations.</p>
+<figure class="ig">
+<svg viewBox="0 0 980 330" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Two migration timelines. Ethereum's published post-quantum roadmap targets core infrastructure around 2029. The US federal horizon runs to 2035, with NIST's draft guidance deprecating RSA-2048 and ECC-256 by 2030 and disallowing them after 2035, and no binding financial-sector mandate yet.">
+  <text x="34" y="34" font-family="'JetBrains Mono',monospace" font-size="13" letter-spacing="2.4" fill="#6b6b6b">TWO MIGRATION CLOCKS</text>
+  <text x="34" y="66" font-family="'Inter Tight',Inter,sans-serif" font-size="21" font-weight="800" fill="#0a0a0c">One has a plan it agreed on. One has a deadline it was given.</text>
+  <text x="34" y="112" font-family="'JetBrains Mono',monospace" font-size="12.5" letter-spacing="1.2" fill="#17a35c">ETHEREUM &#183; PUBLISHED ROADMAP</text>
+  <line x1="34" y1="150" x2="946" y2="150" stroke="#0a0a0c" stroke-opacity=".18" stroke-width="1.5"/>
+  <rect x="34" y="138" width="430" height="24" rx="5" fill="#17a35c" fill-opacity=".8"/>
+  <text x="476" y="156" font-family="'JetBrains Mono',monospace" font-size="13" font-weight="700" fill="#0a0a0c">~2029 core PQ infrastructure</text>
+  <text x="34" y="196" font-family="'JetBrains Mono',monospace" font-size="12.5" letter-spacing="1.2" fill="#c0392b">US FEDERAL / STANDARDS HORIZON</text>
+  <line x1="34" y1="234" x2="946" y2="234" stroke="#0a0a0c" stroke-opacity=".18" stroke-width="1.5"/>
+  <rect x="34" y="222" width="700" height="24" rx="5" fill="#c0392b" fill-opacity=".55"/>
+  <text x="746" y="240" font-family="'JetBrains Mono',monospace" font-size="13" font-weight="700" fill="#0a0a0c">2035 horizon</text>
+  <circle cx="470" cy="234" r="6" fill="#0a0a0c" fill-opacity=".5"/>
+  <text x="408" y="270" font-family="'JetBrains Mono',monospace" font-size="11.5" fill="#6b6b6b">2030 DEPRECATED</text>
+  <text x="34" y="300" font-family="'Inter Tight',Inter,sans-serif" font-size="15" font-weight="700" fill="#0a0a0c">NIST&#8217;s draft guidance deprecates RSA-2048 and ECC-256 by 2030 and disallows them after 2035.</text>
+  <text x="34" y="320" font-family="'Inter Tight',Inter,sans-serif" font-size="15" font-weight="700" fill="#0a0a0c">For the financial sector specifically, there is still <tspan fill="#c0392b">no binding mandate at all</tspan>.</text>
+</svg>
+<figcaption>Ethereum&rsquo;s roadmap is a plan its participants converged on. The 2035 date is a horizon set for institutions by policy, which is a different kind of object.</figcaption>
+</figure>
+<p>And for banks specifically, the honest finding is worse than a slow deadline: <strong>there is not yet a binding one.</strong> The G7 Cyber Expert Group, co-chaired by the US Treasury, published a roadmap in January 2026. Swift has a mandatory item landing in 2027. Beyond that, the sector is operating on anticipated regulation rather than issued regulation. You cannot be behind schedule if the schedule has not been written, which sounds like freedom and is actually the problem.</p>
+<p>Now consider what those two processes are. One is a standards body publishing drafts, a memorandum setting a goal a decade out, and thousands of independently-governed institutions each waiting for supervisory guidance before touching systems that clear real money &mdash; every one of them with a rational incentive to move last, because the first mover absorbs the breakage. The other is a protocol with a published roadmap, client teams already implementing against it, and an upgrade mechanism its participants have used repeatedly in public.</p>
+<p class="pull">A deadline a decade away, handed down to institutions whose incentive is to move last, is not a plan. It is a description of how long the problem is expected to be tolerated.</p>
+<p>We should be fair about the asymmetry, because it cuts both ways. Banks are migrating systems where a failed upgrade means payments stop and people cannot buy food, under supervisors who will hold them responsible for exactly that. Caution there is not stupidity; it is the correct response to the cost of being wrong. Ethereum can move faster partly because the consequences of its mistakes land differently, and partly because it is younger and smaller. A fork that goes badly is survivable in a way that a failed settlement run at a clearing bank is not.</p>
+<p>But the asymmetry does not make the timelines equivalent, and it is not an argument for a ten-year horizon. The relevant comparison is not caution versus recklessness. It is a system that has agreed on a plan and started executing against a system that is still assembling the authority to require one.</p>
+<p>And there is a structural point underneath the dates that matters more than either of them. The lattice result above is the clearest argument yet that <em>no single algorithm choice is the answer</em>, because the designated replacement took a dent before most institutions had deployed it. What protects you over a decade is not picking the right scheme. It is being able to change schemes without rebuilding everything &mdash; and that property, cryptographic agility, is exactly what Ethereum&rsquo;s account-level signature abstraction is designed to provide. An account that can adopt a new signature scheme is a different kind of object from a system where the algorithm is welded into every layer and a migration requires a decade of coordinated permission.</p>
+<p>So yes: crypto is vulnerable. Every honest person in this industry should say so, and this post has spent most of its length saying it. But &ldquo;crypto is vulnerable&rdquo; is usually deployed as though the alternative is not. The alternative is vulnerable too, on the same mathematics, with more legacy, more counterparties, and a slower mechanism for changing anything. The difference worth betting on is not who is safe today. Nobody is. It is who can still be moving when the ground shifts.</p>
 
 <h2 id="s7">Where Swop actually stands today</h2>
+<p>Keys are not a magic word, and it is worth saying so once before we talk about ourselves: moving to keys deletes the stolen-database problem and hands you a new one, because the dominant attack on wallet users is no longer cracking anything &mdash; it is persuading someone to sign something they could not read. That is a real cost and it is the reason the rest of this section is about what we have and have not done, rather than a claim to have solved it.</p>
 <p>It would be convenient to end with a product claim. Instead, here is our own position, including the uncomfortable part, because a post arguing that email is the weak link should say where its author sits.</p>
 <p>Swop is fully self-custodial &mdash; keys are generated and held on your device; Swop never holds them. Wallets run on Privy today. You can export your private key, which is the only recovery path in this entire post that does not depend on a company, an inbox or a password manager.</p>
 <p>And then the honest part. Swop supports sign-in passkeys &mdash; Face ID, Touch ID, Windows Hello or a hardware key instead of an email code. But <strong>adding a passkey does not switch email off.</strong> It adds a second door rather than closing the first, and an attacker will always take the weaker one. By itself, it is a convenience upgrade, not a security boundary. That is not a Swop quirk; it is the most common way passkey rollouts across the industry end up delivering less than they appear to.</p>
@@ -288,6 +335,10 @@
 <p>A passkey signature is cryptographically bound to the site that requested it, so a fake site cannot replay it &mdash; that removes phishing as a mechanism rather than relying on users to spot a fake. The common failure is that adding a passkey often does not disable the older email or password path, so an attacker simply uses the weaker one. A passkey only becomes a security boundary when the alternatives are removed or downgraded.</p>
 <h3>Is Ethereum quantum-resistant?</h3>
 <p>Not today. Account signatures use elliptic-curve cryptography that a sufficiently large quantum computer could break, and Google Quantum AI research in March 2026 estimated roughly 1,200 logical qubits to break 256-bit elliptic curve cryptography. The Ethereum Foundation has a published post-quantum roadmap &mdash; signature abstraction at the account level, hash-based signatures for validators, and proof systems for the larger signatures &mdash; targeting core infrastructure around 2029, with ecosystem migration beyond that.</p>
+<h3>Did AI just break encryption?</h3>
+<p>No. In late November 2026 Anthropic published papers describing a theoretical quantum algorithm against the lattice problems behind the ML-KEM and ML-DSA post-quantum standards, reportedly found with an internal research model. An independent review group of cryptographers concluded it &ldquo;falls far short of compromising the current NIST standards,&rdquo; estimating a cost of a 302-digit number of quantum operations, with no improvement to classical attacks and a requirement for a large quantum computer that does not exist. Separately, AI-written GPU code set new RSA factoring records at RSA-260 and RSA-896, which lowered the engineering cost of known methods rather than breaking the underlying problem. RSA-2048 has not been factored.</p>
+<h3>Who is further along on post-quantum migration, banks or Ethereum?</h3>
+<p>By published timelines, Ethereum. Its post-quantum roadmap is public and targets core infrastructure around 2029. On the institutional side, US National Security Memorandum 10 set a goal of mitigating as much quantum risk as feasible by 2035, and NIST's draft transition guidance proposes deprecating RSA-2048 and ECC-256 by 2030 and disallowing them after 2035. For the financial sector specifically there is no binding mandate yet, only a G7 roadmap and anticipated regulation. The caveat worth keeping is that banks migrate systems where a failed upgrade stops payments, so caution there is rational rather than merely slow.</p>
 <h3>Would post-quantum cryptography have prevented recent breaches?</h3>
 <p>No. Post-quantum cryptography defends against a future adversary capable of breaking current cryptography. It does nothing about phishing, unpatched software, stolen sessions or social engineering, which is what actually causes breaches today. The one genuine overlap is &ldquo;harvest now, decrypt later&rdquo; &mdash; encrypted data captured today and decrypted once the hardware exists &mdash; which is a real reason to migrate early, but an argument about long-lived secrets rather than about logins.</p>
 

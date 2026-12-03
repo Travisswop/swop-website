@@ -10,7 +10,7 @@ Swop Journal
 
 Product releases, market structure, engineering, and the occasional argument about where money is going next. Written by the people shipping it.
 
-[Latest — Perspective Nobody broke the encryption. The logins broke. Almost nothing breached this year was breached by defeating cryptography. The maths held — and the fix being sold for the next decade addresses a different problem entirely. ST Swop Team Nov 17, 2026 13 min Filed Perspective · Security Reading 13 min Format Essay · FAQ Read the post](https://www.swopme.co/blog/nobody-broke-the-encryption)
+[Latest — Perspective Nobody broke the encryption. The logins broke. Almost nothing breached this year was breached by defeating cryptography. The maths held — and the fix being sold for the next decade addresses a different problem entirely. ST Swop Team Dec 3, 2026 13 min Filed Perspective · Security Reading 13 min Format Essay · FAQ Read the post](https://www.swopme.co/blog/nobody-broke-the-encryption)
 
 Recent 39 posts
 
