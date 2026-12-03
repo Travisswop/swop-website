@@ -138,7 +138,10 @@ async function checkUrlsLive(posts) {
     return;
   }
 
-  let replyTo;
+  // --reply-to <tweetId>: chain onto an existing post instead of starting a new
+  // thread. Added because a long thread buried the article link in the final
+  // post, where nobody reading post 1 would ever see it.
+  let replyTo = arg('--reply-to');
   const posted = [];
   for (const text of posts) {
     const body = replyTo ? { text, reply: { in_reply_to_tweet_id: replyTo } } : { text };
