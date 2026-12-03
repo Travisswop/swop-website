@@ -37,6 +37,19 @@ The 8 daily steps. Every routine run and every human review checks against this 
    already shared (dedupe by blogId).
 7. X thread: author `editorial/distribution/<slug>.x-thread.json`, dry-run then
    `node editorial/post-to-x.js --thread <file> --live`.
+
+   **Thread length and shape (Travis, 2026-12-03 — standing rule).**
+   **8 posts maximum.** The thread is a SUMMARY that sells the click, not a
+   retelling of the article. If the thread contains the whole argument the
+   reader has no reason to open the blog, which is the only place the post
+   actually lives.
+   **Put the link in the FIRST post as well as the last.** On 12-03 a 43-post
+   thread carried the link only in post 43 — technically present, effectively
+   invisible, because nobody reading post 1 scrolls that far. Checking "the
+   link is in the thread" is the wrong test; the test is whether the first
+   reader sees it.
+   `post-to-x.js --reply-to <tweetId>` chains onto an existing post, so a
+   missing link can be fixed with one reply instead of reposting a thread.
 8. LinkedIn (Travis's request, 2026-09-10): write the caption to
    `editorial/distribution/<slug>.linkedin.txt`, then
    `cd editorial/social && node post.js --platforms linkedin --text "$(cat ../distribution/<slug>.linkedin.txt)" --live`
