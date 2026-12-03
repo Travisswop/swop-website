@@ -14,6 +14,10 @@ Each row has a source and a verified-on date. Travis adds/verifies rows; the age
 | Claim | Exact wording to use | Source | Verified |
 |---|---|---|---|
 | Self-custody | "You control your Swop wallet: nothing moves without your approval, you can export your private key, and Swop never holds your keys. Wallets run on Privy today." | Travis, approved 2026-11-10 (replaces the retracted "keys are generated and held on your device" wording) | 2026-11-10 |
+| Sign-in passkeys | "Swop supports sign-in passkeys: you can sign in with Face ID, Touch ID, Windows Hello or a hardware key instead of an email code." | Travis, approved 2026-12-03 (reviewed in the post) | 2026-12-03 |
+| Passkey is additive (honest) | "Adding a sign-in passkey does not disable email sign-in. Until you also turn on transaction security, an attacker who controls your email can still sign in." | Travis, approved 2026-12-03 (reviewed in the post) | 2026-12-03 |
+| Transaction MFA is separate | "Passkey verification for transactions is a separate setting, under Wallet Settings -> Transaction Security. It is off unless you turn it on." | Travis, approved 2026-12-03 (reviewed in the post). RE-CHECK: if it is default-ON for new wallets this understates us and the post needs an edit. | 2026-12-03 |
+| What transaction MFA protects | "With transaction verification on, someone who gets into your account still cannot move funds without your passkey." | Travis, approved 2026-12-03 (reviewed in the post) | 2026-12-03 |
 | Sponsored gas | "Transactions on Swop are gas-sponsored — you don't need to hold SOL or ETH to transact." | swopme.co landing ("Free transactions") | 2026-08-26 |
 | Chains live | "Swop runs on Solana, Ethereum, Base, and Polygon." | swopme.co landing (live ticker) | 2026-08-26 |
 | Checkout fee | "SwopPay checkout charges a 0.5% fee." | Travis, 2026-08-26 | 2026-08-26 |
@@ -63,25 +67,6 @@ Each row has a source and a verified-on date. Travis adds/verifies rows; the age
 | User / transaction counts | No public number exists yet — never estimate |
 | SWOP token — any claim at all | **No token row exists. Blocks cb204 "Copy trading on Solana" (Tue 9/23) and the parked "Swop is the people's network" post.** Proposed wording below — Travis to confirm, correct, or reject each line, then they move up to Verified. |
 
-### Proposed auth/security rows — awaiting Travis (drafted 2026-11-17)
-
-Read from `desktop-app` source, **not** from a product page: `app/(pages)/account-security/page.tsx`
-and `app/(pages)/wallet-settings/page.tsx`. Reading code is not verification —
-**nothing here may be published until Travis promotes it.** Drafted for the
-"Nobody broke the encryption" post, which discloses Swop's own position rather than
-writing around it.
-
-| Proposed claim | Exact wording to approve or correct | Where it came from |
-|---|---|---|
-| Sign-in passkeys exist | "Swop supports sign-in passkeys: you can sign in with Face ID, Touch ID, Windows Hello or a hardware key instead of an email code." | account-security page copy, verbatim |
-| Passkey is ADDITIVE (the honest one) | "Adding a sign-in passkey does not disable email sign-in. Until you also turn on transaction security, an attacker who controls your email can still sign in." | The UI states the passkey "adds a login method only". This is the claim that makes the post honest — if it is wrong, the post must change. |
-| Transaction MFA exists and is separate | "Passkey verification for transactions is a separate setting, under Wallet Settings → Transaction Security. It is off unless you turn it on." | wallet-settings + account-security copy ("Does not create sign-in passkeys"; "currently off") |
-| What transaction MFA actually protects | "With transaction verification on, someone who gets into your account still cannot move funds without your passkey." | Inferred from the feature's purpose — **Travis must confirm this is what it gates** before it is published. |
-| Key export as the real backstop | "You can export your private key, which does not depend on Swop, your email, or any password manager." | Already Verified in the self-custody row; restated here for this post's context. |
-
-**Open question for Travis, not a claim:** is transaction security off by default for
-new wallets? The post currently says it is opt-in. If that changes, the post needs an
-edit — and if it is defaulted ON, that is a much better story and should be said loudly.
 
 ### Proposed token rows — awaiting Travis (drafted 2026-09-15)
 
