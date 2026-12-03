@@ -32,9 +32,9 @@ Settings → AI assistants
 
 ### Beta today, more coming.
 
-Ask Swop, powered by Ovi, is in the Swop app now. The standalone Ovi app for web, Mac and iPhone is being built.
+Ask Swop, powered by Ovi, is in the Swop app now. The independent Ovi workspace, Mac app and model API are available in beta. The iPhone update is in testing.
 
-Building Ovi app
+Beta Ovi web, Mac and model API
 
 S.02 · In 30 seconds
 
@@ -176,7 +176,7 @@ Ask Swop in the app Beta
 
 @Ovi in groups Beta
 
-Ovi app · web, Mac, iPhone Building
+Ovi web and Mac Beta
 
 iMessage · Ask Swop Building
 
@@ -228,13 +228,14 @@ We tag everything. If it says Building, you can't use it yet.
 
 Beta today
 
+- **Independent Ovi workspace, Mac app and model API.** Train adapters on your Mac and use them through your Ovi account.
 - **Ovi in the Swop app.** Strategies across swaps, perps and prediction markets, with autonomy settings, caps and approvals.
 - **Talk to it from any AI.** Message your agent, change its strategy or approve what it proposes through the [Swop MCP](https://www.swopme.co/mcp).
 - **Swop Credits** for AI usage, funded with SWOP.
 
 Building
 
-- **The Ovi app** on web, Mac and iPhone (internal testing now).
+- **Ovi for iPhone** (internal testing).
 - **Ask Swop in iMessage**, powered by Ovi.
 - **Swop Credits billing** for the standalone Ovi app and API.
 - **Local models** running on Swop's own hardware.
@@ -243,7 +244,6 @@ Building
 Next
 
 - **Ovi's own models**, trained only on examples people chose to share.
-- **Ovi API** for developers.
 - **Ovi in El Dorado:** talk to any building or bot.
 
 S.07 · Plugs into
