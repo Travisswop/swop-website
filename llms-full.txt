@@ -2568,11 +2568,11 @@ Ovi Desktop · Model Studio
 
 ## Train on your Mac. Chat in Ovi.
 
-Teach a starting model with your examples, then connect your Mac to the same Ovi account you use on your phone.
+Train an adapter on your Mac, then use it in your independent Ovi workspace and public API. Sign in with an Ovi account or connect your Swop identity.
 
 ### Your own model, in your normal chats
 
-Choose a model size, add training examples and train an adapter. Pair from Ovi’s Settings → My computer, then choose your trained model in a chat.
+Choose a model size, add training examples and train an adapter. Open your Ovi workspace, enter the code from Ovi Desktop, then choose your model in chat. Your Mac runs the model; keep it awake and online.
 
 ### ⓘ What is an adapter?
 
@@ -2590,7 +2590,9 @@ The public download is being prepared. It will appear here after Apple signing a
 
 ### ⓘ Which Ovi account do I use?
 
-Use your existing Ovi account in the TestFlight app. The desktop companion pairs with that account using a short-lived code; you do not need a separate Studio account. Local hosting is currently limited to enabled pilot accounts.
+Create an independent Ovi account or continue with Swop at ovi.swopme.co. Use that same Ovi account on your phone and pair your Mac with its short-lived code. Swop wallet access is optional and each transaction requires review. Your existing Swop app and agent are separate.
+
+[Open Ovi workspace](https://ovi.swopme.co/) [Ovi API guide](https://ovi.swopme.co/api.html)
 
 S.04 · Your rules
 
@@ -2722,7 +2724,7 @@ S.09 · Questions
 
 ### Is Ovi available now?
 
-Ovi is in beta inside the Swop app as your AI trading agent, and you can talk to it from Claude, ChatGPT or Grok through the Swop MCP. The standalone Ovi app for web, Mac and iPhone is still being built.
+Ovi is in beta inside the Swop app as your AI trading agent, and you can talk to it from Claude, ChatGPT or Grok through the Swop MCP. The independent Ovi workspace is available at ovi.swopme.co, with local model training on Apple Silicon Macs and a public model API. The iPhone app is distributed separately through TestFlight.
 
 ### Can Ovi spend my money without asking?
 
