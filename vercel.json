@@ -402,6 +402,11 @@
   ],
   "redirects": [
     {
+      "source": "/downloads/OviDesktop-0.3.0-arm64.zip",
+      "destination": "https://github.com/Travisswop/swop-website/releases/download/ovi-desktop-v0.3.0/OviDesktop-0.3.0-arm64.zip",
+      "permanent": false
+    },
+    {
       "source": "/shop.html",
       "destination": "/shop",
       "permanent": true

@@ -1,1 +1,10 @@
-{"release":null}
+{
+  "release": {
+    "version": "0.3.0",
+    "architecture": "arm64",
+    "minimumMacOS": "14.0",
+    "notarized": true,
+    "sha256": "501b8c87a8a8add1d809e28a7c09aec41602db8905a7abd1528789836aae5e5f",
+    "path": "/downloads/OviDesktop-0.3.0-arm64.zip"
+  }
+}
