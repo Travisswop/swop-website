@@ -14,6 +14,10 @@ Each row has a source and a verified-on date. Travis adds/verifies rows; the age
 | Claim | Exact wording to use | Source | Verified |
 |---|---|---|---|
 | Self-custody | "You control your Swop wallet: nothing moves without your approval, you can export your private key, and Swop never holds your keys. Wallets run on Privy today." | Travis, approved 2026-11-10 (replaces the retracted "keys are generated and held on your device" wording) | 2026-11-10 |
+| Sign-in passkeys | "Swop supports sign-in passkeys: you can sign in with Face ID, Touch ID, Windows Hello or a hardware key instead of an email code." | Travis, approved 2026-12-03 (reviewed in the post) | 2026-12-03 |
+| Passkey is additive (honest) | "Adding a sign-in passkey does not disable email sign-in. Until you also turn on transaction security, an attacker who controls your email can still sign in." | Travis, approved 2026-12-03 (reviewed in the post) | 2026-12-03 |
+| Transaction MFA is separate | "Passkey verification for transactions is a separate setting, under Wallet Settings -> Transaction Security. It is off unless you turn it on." | Travis, approved 2026-12-03 (reviewed in the post). RE-CHECK: if it is default-ON for new wallets this understates us and the post needs an edit. | 2026-12-03 |
+| What transaction MFA protects | "With transaction verification on, someone who gets into your account still cannot move funds without your passkey." | Travis, approved 2026-12-03 (reviewed in the post) | 2026-12-03 |
 | Sponsored gas | "Transactions on Swop are gas-sponsored — you don't need to hold SOL or ETH to transact." | swopme.co landing ("Free transactions") | 2026-08-26 |
 | Chains live | "Swop runs on Solana, Ethereum, Base, and Polygon." | swopme.co landing (live ticker) | 2026-08-26 |
 | Checkout fee | "SwopPay checkout charges a 0.5% fee." | Travis, 2026-08-26 | 2026-08-26 |
@@ -62,6 +66,7 @@ Each row has a source and a verified-on date. Travis adds/verifies rows; the age
 | Swap fee rate | A 0.5% swap fee exists (privyWalletService.js references it, and the referral share is computed on it). The exact PUBLIC wording is still unconfirmed — ask Travis before stating a swap-fee number in a post. Previously recorded as fully unconfirmed. The CHECKOUT fee (0.5%, both rails), the referral share (0.25%) and agent pricing (SWOP) were verified 2026-09-24 and moved up; the swap fee was not. Do not infer it from the checkout rate. |
 | User / transaction counts | No public number exists yet — never estimate |
 | SWOP token — any claim at all | **No token row exists. Blocks cb204 "Copy trading on Solana" (Tue 9/23) and the parked "Swop is the people's network" post.** Proposed wording below — Travis to confirm, correct, or reject each line, then they move up to Verified. |
+
 
 ### Proposed token rows — awaiting Travis (drafted 2026-09-15)
 
