@@ -48,6 +48,8 @@ Here is the structural problem with the login model most of the internet still r
 
 Email was designed in the era of trusted networks. It was never built to be the custodian of every other account you hold; it became that by accident, because it was the one identifier everybody already had. The consequence is that your security is not the strength of your strongest login. It is the strength of your weakest recovery path, and for most people that path is a mail account that has been compromised somewhere already.
 
+What to do about this today The practical move, and it takes ten minutes: **put a passkey on your email account itself** — the one every reset link lands in. Gmail, Outlook and iCloud all support it. If you own a hardware key, use that; a physical key cannot be phished, relayed or talked out of you over the phone, which is exactly the set of attacks described above. But apply this post’s own lesson while you do it. A passkey added beside SMS codes and a password is a second door, not a closed one, and an attacker will take whichever is weaker. So in the same sitting, remove the phone number as a recovery method where the provider allows it, drop SMS as a second factor in favour of the passkey, and check what the account’s own “lost access” flow falls back to. That last step is the one people skip, and it is where the skeleton key usually turns out to still be hanging.
+
 ## What a takeover actually looks like
 
 Described abstractly, “account takeover” sounds like a single dramatic event. In practice it is a chain of small, individually reasonable steps, and seeing the chain is what makes the structural argument land.
@@ -146,7 +148,7 @@ Swop is fully self-custodial — keys are generated and held on your device; Swo
 
 And then the honest part. Swop supports sign-in passkeys — Face ID, Touch ID, Windows Hello or a hardware key instead of an email code. But **adding a passkey does not switch email off.** It adds a second door rather than closing the first, and an attacker will always take the weaker one. By itself, it is a convenience upgrade, not a security boundary. That is not a Swop quirk; it is the most common way passkey rollouts across the industry end up delivering less than they appear to.
 
-If you use Swop, do this The setting that actually changes your exposure is **Transaction Security**, in Wallet Settings — passkey verification on transactions. It is a separate setting from sign-in passkeys, and it is off unless you turn it on. With it on, someone who gets into your account still cannot move funds without your passkey. If you read one sentence of this post as an instruction, make it that one. And for completeness, as we have said before: Swop has not commissioned a third-party security audit to date.
+If you use Swop, do this The setting that actually changes your exposure is **Transaction Security**, in Wallet Settings — passkey verification on transactions. It is a separate setting from sign-in passkeys, and it is off unless you turn it on. With it on, someone who gets into your account still cannot move funds without your passkey. If you read one sentence of this post as an instruction, make it that one — and the second is the one above about your email account, because until your inbox is behind a passkey, it is still the shortest route to everything else you own. And for completeness, as we have said before: Swop has not commissioned a third-party security audit to date.
 
 Where this is going, and what we think the industry owes people, is the same thing: recovery that does not reintroduce a skeleton key. It is worth being concrete about what that means rather than gesturing at a future. That means a passkey that makes email insufficient rather than merely optional, step-up verification on the actions that actually move value, and a real self-custody backstop for anyone who wants out of trusting a provider at all. The last of those exists today. The first two are the work.
 
@@ -165,6 +167,10 @@ Usually as a chain of small steps rather than one dramatic break. Credentials su
 ### Why is email a security weak point?
 
 Because it is the recovery path for almost everything else. Forgotten passwords, magic links and one-time codes all end at your inbox, which makes it the root of trust for every other account you hold. Your security therefore equals the strength of your weakest recovery path rather than your strongest login, and email was never designed to be a custodian for everything else.
+
+### How do I protect my email account from being the weak link?
+
+Add a passkey to the email account itself — Gmail, Outlook and iCloud all support it, and a hardware security key is the strongest version because it cannot be phished, relayed or talked out of you by phone. The step most people miss is the second half: a passkey added beside a password and SMS codes is an extra door rather than a closed one, and an attacker uses whichever is weakest. In the same sitting, remove the phone number as a recovery method where the provider allows it, drop SMS as a second factor in favour of the passkey, and check what the account's own lost-access flow falls back to.
 
 ### Do passkeys stop phishing?
 
